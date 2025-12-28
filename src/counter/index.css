@@ -1,0 +1,84 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main container */
+.mainCard {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+/* Card */
+.card {
+  background-color: #ffffff;
+  width: 300px;
+  padding: 25px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  margin-bottom: 20px;
+}
+
+/* Title */
+.card h1:first-child {
+  font-size: 28px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+/* Count value */
+.card h1:last-child {
+  font-size: 48px;
+  color: #667eea;
+  font-weight: bold;
+}
+
+/* Button container */
+.mainCard div:last-child {
+  display: flex;
+  gap: 15px;
+}
+
+/* Buttons */
+button {
+  padding: 10px 18px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Individual button colors */
+button:nth-child(1) {
+  background-color: #28a745; /* Increment */
+}
+
+button:nth-child(2) {
+  background-color: #ffc107; /* Reset */
+  color: #333;
+}
+
+button:nth-child(3) {
+  background-color: #dc3545; /* Decrement */
+}
+
+/* Hover effects */
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Active click */
+button:active {
+  transform: scale(0.95);
+}
